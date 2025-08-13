@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "281650949342",
+    "project_id": "competition-63bde",
+    "storage_bucket": "competition-63bde.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:281650949342:android:95e5931ce6ad5226f7a64f",
+        "android_client_info": {
+          "package_name": "com.mahraganelkraza.competition"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvhgA_AmbUZTZNe_1iqRPjXtg_OM8KPng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
